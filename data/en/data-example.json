@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "lang": "en"
+  },
+  "about": {
+    "title": "About me",
+    "description": "A fictional professional specializing in software development and data analysis, with experience in technology projects, process automation and modern web development. Passionate about innovation, artificial intelligence and business system optimization."
+  },
+  "skills": {
+    "title": "Skills",
+    "items": [
+      {
+        "category": "Languages",
+        "items": [
+          "JavaScript",
+          "Python",
+          "TypeScript",
+          "SQL"
+        ]
+      },
+      {
+        "category": "Backend",
+        "items": [
+          "Node.js",
+          "Express",
+          "REST APIs",
+          "MongoDB"
+        ]
+      },
+      {
+        "category": "Frontend",
+        "items": [
+          "React",
+          "Next.js",
+          "Tailwind CSS"
+        ]
+      },
+      {
+        "category": "Other tools",
+        "items": [
+          "Git",
+          "Docker",
+          "Figma",
+          "Jira"
+        ]
+      }
+    ]
+  },
+  "experience": {
+    "title": "Experience",
+    "items": [
+      {
+        "organization": "TechNova Solutions",
+        "role": "Full Stack Developer",
+        "dates": "January 2024 — Present",
+        "description": "Development of scalable web applications, integration of APIs and optimization of databases for enterprise platforms."
+      },
+      {
+        "organization": "Digital Future Labs",
+        "role": "Data analyst",
+        "dates": "March 2022 — December 2023",
+        "description": "Implementation of interactive dashboards and automation of reports for strategic information analysis."
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "items": [
+      {
+        "name": "Smart Event Manager",
+        "tech-used": "React | Node.js | MongoDB | Tailwind CSS",
+        "url": "en.wikipedia.org/wiki/Curriculum_vitae",
+        "description": "Fictional platform for the management and organization of corporate and academic events."
+      }
+    ]
+  },
+  "achievements": {
+    "title": "Achievements",
+    "items": [
+      {
+        "title": "National Innovation Hackathon winner",
+        "organization": "Tech Community LATAM",
+        "date": "2025"
+      },
+      {
+        "title": "Recognition of technological excellence",
+        "organization": "Digital Awards",
+        "date": "2023"
+      }
+    ]
+  },
+  "education": {
+    "title": "Education and certificates",
+    "items": [
+      {
+        "degree": "Engineering in computer systems",
+        "organization": "Instituto Tecnológico Internacional",
+        "dates": "July 2026"
+      },
+      {
+        "degree": "Certification in Web Development",
+        "organization": "Online Tech Academy",
+        "dates": "April 2024",
+        "url": "en.wikipedia.org/wiki/Curriculum_vitae"
+      },
+      {
+        "degree": "Certification in data science",
+        "organization": "Global Learning Platform",
+        "dates": "November 2023",
+        "url": "en.wikipedia.org/wiki/Curriculum_vitae"
+      }
+    ]
+  }
+}
