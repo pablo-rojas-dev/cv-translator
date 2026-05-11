@@ -2,6 +2,10 @@
 # cv-translator
 `cv-translator` es un script que traduce tu cv de inglés a español y viceversa, generando en el proceso ambos archivos pdf listos para que los uses. El script funciona utilizando la plantilla impulsada por [Typst](https://typst.app/) e inspirada por [ats-friendly-resume](https://typst.app/universe/package/ats-friendly-resume) para generar los documentos y del modelo [NLLB-200](https://huggingface.co/facebook/nllb-200-3.3B) para realizar las traducciones. 
 
+## Ejemplo de la plantilla
+<img src="./assets/cv-example-1.png" alt="cv plantilla" width="300"/> <img src="./assets/cv-example-2.png" alt="cv plantilla" width="300"/>
+
+
 ## Instalación
 ### 0. Clona el respositorio 
 ```shell
@@ -44,7 +48,3 @@ node scripts/translate-and-build.js --from es --to en --compile
 ```shell
 node scripts/translate-and-build.js --from en --to es --compile
 ```
-
-## Ejemplo de la plantilla
-<img src="./assets/cv-example-1.png" alt="cv plantilla" width="300"/>
-<img src="./assets/cv-example-2.png" alt="cv plantilla" width="300"/>
