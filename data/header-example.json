@@ -1,0 +1,11 @@
+{
+  "name": "Alex Martínez",
+  "role": "Full Stack Developer",
+  "mail": "alex.martinez.dev@example.com",
+  "location": "Madrid, España",
+  "linkedin": "linkedin.com/",
+  "github": "github.com/",
+  "portfolio": "google.com",
+  "qr-url": "en.wikipedia.org/wiki/Curriculum_vitae",
+  "qr-image": "../assets/qr.png"
+}
