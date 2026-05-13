@@ -32,6 +32,5 @@
 #skills(data)
 #experience(data)
 #projects(data)
-#pagebreak()
 #achievements(data)
 #education(data)
