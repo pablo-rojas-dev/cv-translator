@@ -3,6 +3,7 @@ import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { pipeline, env } from "@huggingface/transformers";
 import cliProgress from "cli-progress";
+import header from '../data/header.json' with { type: "json" };
 
 const PROJECT_ROOT = process.cwd();
 
@@ -13,7 +14,7 @@ const LANG_CODES = {
 
 const SECTION_TITLE_MAP = {
   "Sobre mí": "About me",
-  "Habilidades": "Skills",
+  "Habilidades técnicas": "Technical skills",
   "Experiencia": "Experience",
   "Proyectos": "Projects",
   "Projects": "Proyectos",
@@ -266,8 +267,19 @@ function countTranslatableStrings(value, context = {}) {
   return 0;
 }
 
+const toKebabCase = str =>
+  String(str || '')
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9\s-_]/g, '')
+    .replace(/[_\s]+/g, '-');
+
 function compileTypst(lang) {
-  const outputPdf = path.join(PROJECT_ROOT, "output", `cv-${lang}.pdf`);
+  const userName = toKebabCase(header.name)
+
+  const outputPdf = path.join(PROJECT_ROOT, "output", `cv-${userName}-${lang}.pdf`);
 
   const result = spawnSync(
     "typst",
